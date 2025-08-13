@@ -8,7 +8,7 @@ Deploy a data analyst agent: an API that uses LLMs to source, prepare, analyze, 
 
 Your application exposes an API endpoint (e.g., `https://app.example.com/api/`).
 
-The endpoint must accept a POST request with a data analysis task description in the body. For example:
+The endpoint must accept a POST request with a data analysis task description in the body. For example: 
 
 ```bash
 curl "https://app.example.com/api/" -F "@question.txt"
